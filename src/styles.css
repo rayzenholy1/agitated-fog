@@ -1,0 +1,47 @@
+.App {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.article-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.article-body {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .article-body {
+    flex-direction: column !important;
+  }
+}
+
+.image-container {
+  flex: 0 0 150px;
+}
+
+.article-image {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.text-content {
+  flex: 1;
+}
+
+.meta-data {
+  margin-top: 15px;
+  font-style: italic;
+  opacity: 0.8;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 10px;
+}
